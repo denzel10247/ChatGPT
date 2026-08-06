@@ -1,0 +1,13 @@
+page {
+  --primary: #6c5ce7;
+  --primary-soft: #eeeafd;
+  --text: #29263a;
+  --muted: #8d899e;
+  background: #f7f5ff;
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  font-size: 28rpx;
+}
+
+button::after { border: 0; }
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }

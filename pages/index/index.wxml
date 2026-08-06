@@ -1,0 +1,35 @@
+<view class="page safe-bottom">
+  <view class="hero">
+    <view class="brand"><text class="brand-dot">✦</text> 心语</view>
+    <view class="hero-title">此刻，想听见怎样的心声？</view>
+    <view class="hero-sub">选一种心情，收下一句只属于此刻的话</view>
+  </view>
+
+  <scroll-view class="categories" scroll-x enable-flex show-scrollbar="false">
+    <view wx:for="{{categories}}" wx:key="id" class="category {{active === item.id ? 'active' : ''}}" data-id="{{item.id}}" bindtap="selectCategory">
+      <text class="category-emoji">{{item.emoji}}</text><text>{{item.name}}</text>
+    </view>
+  </scroll-view>
+
+  <view class="input-card">
+    <view class="label">想对谁说 <text>（选填）</text></view>
+    <input value="{{keyword}}" bindinput="onKeyword" maxlength="12" placeholder="输入名字、昵称或一个关键词" placeholder-class="placeholder" />
+    <text class="count">{{keyword.length}} / 12</text>
+  </view>
+
+  <view class="quote-card">
+    <view class="quote-mark">“</view>
+    <view class="quote {{generating ? 'typing' : ''}}">{{displayResult}}</view>
+    <view class="signature"><view class="line"></view> 心语 · 给此刻的你</view>
+    <view class="actions">
+      <button bindtap="copyText"><text>▣</text> 复制</button>
+      <button bindtap="toggleFavorite"><text>{{saved ? '♥' : '♡'}}</text> {{saved ? '已收藏' : '收藏'}}</button>
+      <button open-type="share"><text>↗</text> 分享</button>
+    </view>
+  </view>
+
+  <button class="generate" bindtap="createSentence" loading="{{generating}}" disabled="{{generating}}">
+    <text wx:if="{{!generating}}">✦</text> {{generating ? '正在聆听…' : '换一句心语'}}
+  </button>
+  <view class="tip">每一次点击，都是与自己的轻声对话</view>
+</view>

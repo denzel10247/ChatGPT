@@ -1,0 +1,15 @@
+{
+  "description": "心语微信小程序",
+  "packOptions": { "ignore": [] },
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true
+  },
+  "compileType": "miniprogram",
+  "appid": "touristappid",
+  "projectname": "xinyu-miniprogram",
+  "miniprogramRoot": "./"
+}

@@ -1,0 +1,16 @@
+<view class="page">
+  <view class="title">收藏的心语</view>
+  <view class="subtitle">把让你心动的句子留在这里</view>
+  <view class="tabs">
+    <view class="{{tab === 'favorites' ? 'active' : ''}}" data-tab="favorites" bindtap="switchTab">我的收藏 · {{favorites.length}}</view>
+    <view class="{{tab === 'history' ? 'active' : ''}}" data-tab="history" bindtap="switchTab">最近生成</view>
+  </view>
+  <block wx:if="{{(tab === 'favorites' ? favorites : history).length}}">
+    <view wx:for="{{tab === 'favorites' ? favorites : history}}" wx:key="id" class="card">
+      <text class="mark">“</text><view class="text">{{item.text}}</view>
+      <view class="card-bottom"><text>✦ 心语</text><view><text class="action" data-text="{{item.text}}" bindtap="copy">复制</text><text wx:if="{{tab === 'favorites'}}" class="action remove" data-text="{{item.text}}" bindtap="remove">删除</text></view></view>
+    </view>
+    <button wx:if="{{tab === 'history'}}" class="clear" bindtap="clearHistory">清空记录</button>
+  </block>
+  <view wx:else class="empty"><view class="empty-icon">♡</view><view>{{tab === 'favorites' ? '还没有收藏的心语' : '还没有生成记录'}}</view><view class="empty-tip">去首页邂逅一句让你心动的话吧</view></view>
+</view>
