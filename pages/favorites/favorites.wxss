@@ -1,0 +1,10 @@
+.page { padding: 52rpx 34rpx 80rpx; }
+.title { font-size: 44rpx; font-weight: 700; }.subtitle { color: #9692a4; margin-top: 14rpx; }
+.tabs { display: flex; margin: 44rpx 0 28rpx; background: #ebe8f3; padding: 7rpx; border-radius: 18rpx; }
+.tabs view { flex: 1; text-align: center; padding: 18rpx 0; color: #898597; border-radius: 14rpx; font-size: 25rpx; }
+.tabs .active { background: white; color: #5e4fd0; font-weight: 600; box-shadow: 0 5rpx 16rpx rgba(60,50,100,.08); }
+.card { position: relative; margin-bottom: 22rpx; padding: 34rpx 32rpx 24rpx; background: white; border-radius: 26rpx; overflow: hidden; box-shadow: 0 10rpx 32rpx rgba(76,65,120,.06); }
+.mark { position: absolute; color: #e4dffb; font: 70rpx Georgia; top: 4rpx; left: 18rpx; }.text { position: relative; line-height: 1.75; font-size: 29rpx; min-height: 85rpx; }
+.card-bottom { display: flex; justify-content: space-between; border-top: 1rpx solid #f0eef5; padding-top: 20rpx; margin-top: 20rpx; color: #9a95ab; font-size: 23rpx; }
+.action { color: #6656d9; padding: 12rpx; }.remove { color: #b0acb9; }.clear { background: transparent; color: #9995a7; font-size: 25rpx; margin-top: 25rpx; }
+.empty { text-align: center; color: #8f8b9e; padding-top: 100rpx; }.empty-icon { width: 120rpx; height: 120rpx; line-height: 120rpx; border-radius: 50%; margin: 0 auto 28rpx; color: #8777e7; font-size: 60rpx; background: #ebe7fd; }.empty-tip { font-size: 24rpx; color: #b1adba; margin-top: 15rpx; }

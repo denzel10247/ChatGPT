@@ -1,0 +1,27 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/favorites/favorites",
+    "pages/about/about"
+  ],
+  "window": {
+    "navigationBarTitleText": "心语",
+    "navigationBarBackgroundColor": "#f7f5ff",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f7f5ff",
+    "backgroundTextStyle": "light"
+  },
+  "tabBar": {
+    "color": "#9692a7",
+    "selectedColor": "#6c5ce7",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "心语" },
+      { "pagePath": "pages/favorites/favorites", "text": "收藏" },
+      { "pagePath": "pages/about/about", "text": "关于" }
+    ]
+  },
+  "sitemapLocation": "sitemap.json",
+  "style": "v2"
+}
